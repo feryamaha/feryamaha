@@ -3,11 +3,11 @@
 </div>
 
 <h1 align="center">Fernando Moreira</h1>
-<p align="center"><strong>Full-Stack TypeScript (React/Next.js) · OWASP · Autor do Nemesis Defender</strong></p>
+<p align="center"><strong>Desenvolvedor Full-Stack Pleno | React/Next.js · Node.js · TypeScript | IA aplicada e agentes</strong></p>
 
 <br/>
 
-Desenvolvedor Full-Stack TypeScript com foco em **arquitetura limpa**, **segurança por padrão** e **desenvolvimento assistido por IA sob governança explícita**. Trabalho com React e Next.js App Router em sistemas que exigem previsibilidade, performance e mitigação ativa de risco — sem adivinhar, **com princípios técnicos claros.**
+Desenvolvedor Full-Stack TypeScript com foco em arquitetura limpa, segurança por padrão (OWASP) e desenvolvimento assistido por IA com método próprio: harness, skills, workflows e agentes com governança e revisão humana. Disponível para trabalho remoto, início imediato.
 
 - **Frontend-first** → UI sólida antes de complexidade desnecessária
 - **Arquitetura em camadas** → UI → Hooks → Services → BFF
@@ -17,15 +17,12 @@ Desenvolvedor Full-Stack TypeScript com foco em **arquitetura limpa**, **seguran
 
 ---
 
-## 🛡️ Nemesis Defender
+## Projetos em destaque
 
-Sistema de **enforcement determinístico** para desenvolvimento assistido por IA, escrito em **Rust**. Construído ao longo de ~1 ano dentro de um projeto real de produção, evoluindo de regras em markdown → AST linter automático → três camadas independentes.
-
-- **Camada 1** — Pretool Hook: intercepta comandos antes da execução (hard-gate)
-- **Camada 2** — Content Scanner: AST + denylist + decoder recursivo, 12 visitors
-- **Camada 3** — eBPF Kernel LSM (Linux): bloqueio de syscalls no kernel
-
-> A ideia central: **não confiar que o modelo vai obedecer.** A camada bloqueia mesmo que ele seja enganado ou erre. Validado por ~1 ano em produção real — zero incidente de exclusão de arquivos sem permissão. Portável para Cursor, Windsurf, VS Code, Claude Code e Codex.
+- **[Harvestin](https://github.com/feryamaha/Harvestin)** — agregador de vagas de 20+ fontes com matching de currículo
+- **[MapHunter](https://github.com/feryamaha/MapHunter)** — leads B2B sem site, enriquecimento de CNPJ, exportação
+- **[Cifra-Tom](https://github.com/feryamaha/Cifra-Tom)** — plataforma de cifras com banco, autenticação, PWA e testes E2E
+- **[Portfólio](https://hub-fernando-dev.vercel.app)** — hub-fernando-dev.vercel.app
 
 ---
 
@@ -54,6 +51,20 @@ Sistema de **enforcement determinístico** para desenvolvimento assistido por IA
 
 > **Frontend ≠ "tela bonita"**
 > Frontend moderno é **engenharia de superfície**: UX, estado, rede, cache, risco e produção.
+
+---
+
+## 🛡️ Nemesis Defender
+
+Origem do meu método de governança de agentes.
+
+Sistema de **enforcement determinístico** para desenvolvimento assistido por IA, escrito em **Rust**. Construído ao longo de ~1 ano dentro de um projeto real de produção, evoluindo de regras em markdown → AST linter automático → três camadas independentes.
+
+- **Camada 1** — Pretool Hook: intercepta comandos antes da execução (hard-gate)
+- **Camada 2** — Content Scanner: AST + denylist + decoder recursivo, 12 visitors
+- **Camada 3** — eBPF Kernel LSM (Linux): bloqueio de syscalls no kernel
+
+> A ideia central: **não confiar que o modelo vai obedecer.** A camada bloqueia mesmo que ele seja enganado ou erre. Validado por ~1 ano em produção real — zero incidente de exclusão de arquivos sem permissão. Portável para Cursor, Windsurf, VS Code, Claude Code e Codex.
 
 ---
 
