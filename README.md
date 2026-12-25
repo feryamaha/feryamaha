@@ -70,7 +70,10 @@ Sistema de **enforcement determinístico** para desenvolvimento assistido por IA
 
 ## + De onde venho
 
-Antes de software, foram **17 anos em metrologia 3D** — precisão milimétrica, GD&T avançado e engenharia reversa. Não é trivial: é a origem de como penso código. Contratos explícitos, tolerância zero a ambiguidade e qualidade verificável vieram do background de metrologia para a arquitetura e a segurança.
+Antes de software, foram **17 anos em metrologia 3D** — precisão milimétrica, GD&T avançado e engenharia reversa. Não é trivial: é a origem de como penso código. Contratos explícitos, tolerância zero a 
+ambiguidade e qualidade verificável vieram do background de metrologia para a arquitetura e a segurança.
+
+Cursando Engenharia de Software na Estácio.
 
 ---
 
